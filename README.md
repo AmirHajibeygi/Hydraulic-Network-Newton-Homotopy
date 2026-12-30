@@ -1,5 +1,7 @@
 # Hydraulic Network Analysis with Newton-Type Solving and Pump Continuation
 
+> **Python setup:** Install the project dependencies with `python -m pip install -r requirements.txt`. Versions are unpinned; see the setup and limitations below for external software and configuration.
+
 ## Project overview
 
 This project models steady-state flow in a pressurized liquid network and solves the resulting nonlinear equations for junction pressures and pipe flows. A randomized connected graph is generated from a chosen number of nodes and pipes, assigned boundary pressures and pipe properties, and displayed in a browser alongside solver convergence information.
