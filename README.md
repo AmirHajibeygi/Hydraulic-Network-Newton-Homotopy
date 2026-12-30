@@ -1,5 +1,10 @@
 # Hydraulic Network Analysis with Newton-Type Solving and Pump Continuation
 
+**HYDRAULICS · NUMERICAL METHODS**  
+[Research portfolio](https://github.com/AmirHajibeygi) · [All projects](https://github.com/AmirHajibeygi?tab=repositories)
+
+---
+
 > **Python setup:** Install the project dependencies with `python -m pip install -r requirements.txt`. Versions are unpinned; see the setup and limitations below for external software and configuration.
 
 ## Project overview
