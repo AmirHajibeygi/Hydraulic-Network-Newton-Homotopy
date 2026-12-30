@@ -5,6 +5,28 @@
 
 ---
 
+<div align="center">
+
+<img src="figures/network-medium.png" alt="Example generated network from the project report." width="680">
+
+<sub>Example generated network from the project report.</sub>
+
+</div>
+
+## Project at a glance
+
+| | |
+| --- | --- |
+| **Problem** | How can flows and pressures in an interconnected hydraulic network be calculated? |
+| **Method** | Solve mass and energy balances using a Newton-type method with optional pump continuation. |
+| **Result and scope** | The repository includes network visualizations and solver information; convergence alone does not ensure physically feasible withdrawals. |
+
+**Contents:** [Project overview](#project-overview) · [Hydraulic problem](#hydraulic-problem) · [Governing equations](#governing-equations) · [Network generation](#network-generation) · [Nonlinear solver](#nonlinear-solver) · [Optional pumps and continuation](#optional-pumps-and-continuation) · [Examples from the project report](#examples-from-the-project-report) · [Interactive interface](#interactive-interface) · [Running locally](#running-locally) · [Files](#files) · [Limitations and checks before using results](#limitations-and-checks-before-using-results)
+
+**Related projects:** [numerical methods exercises](https://github.com/AmirHajibeygi/Numerical-Methods-Exercises)
+
+---
+
 > **Python setup:** Install the project dependencies with `python -m pip install -r requirements.txt`. Versions are unpinned; see the setup and limitations below for external software and configuration.
 
 ## Project overview
